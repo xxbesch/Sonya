@@ -1,0 +1,128 @@
+@import "reset.css";
+
+body {
+   background-color: #FFE0EC;
+   display: flex;
+   flex-direction: row;
+   height: auto;
+   width: 100%;    
+   align-items: left;
+   overflow: hidden;
+   font-family: "JetBrains Mono";
+}
+
+.leftscreen {
+  width: 33vw;
+}
+
+.leftscreen {
+  img{
+    width: 70%;
+    height: 70%;
+    object-fit: contain;
+    padding-bottom: 30px;
+  }
+}
+
+.heart {
+  display: flex;
+  flex-direction: column;
+  background-image: url("files/heart.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 96%;
+  height: 20vw;
+  align-items: center;
+  justify-content: center;
+  font-size: 2vw;
+}
+
+.hearttext {
+  padding-right: 7vw;
+  text-align: center;
+}
+
+.heartimg {
+  width: 100%;
+}
+
+.otchet {
+  font-size: 3vw;
+  padding-top: 2vw;
+}
+.sonya{
+  height: 75vw;
+}
+
+.lrscreen {
+  width: 35vw;
+}
+
+.centre{
+  
+  justify-content: center;
+  align-content: space-between;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 35vw;
+
+}
+.bask{
+  width: 104%;
+  height: 400px;
+  padding-top: 50px;
+
+}
+.right{
+  width: 22vw;
+  position: relative;
+}
+.grom{
+   width: 135%;
+   height: 95%;
+   padding-top: 50px;
+   display: block;
+}
+.name{
+  font-size: 6vw;
+  display: flex;
+  justify-content: center;
+  color: #86AFE4;
+  font-weight: 800;
+  padding-top: 30px;
+}
+.cat{
+  position: absolute;
+  top: 50px;
+  right: 0;
+  width: 65%;
+  height: auto;
+  display: block;
+}
+
+.plate{
+  position: fixed;
+  left: 47vw;
+  top: 62vh;
+  width: 12vw;
+  height: auto;
+  cursor: pointer;
+  transform-origin: 50% 50%;
+  z-index: 5;
+}
+
+.plate.onplayer{
+  left: 78vw;
+  width: 10vw;
+}
+
+
+.plate.spin{
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin{
+  from{ transform: rotate(0deg); }
+  to{ transform: rotate(360deg); }
+}
